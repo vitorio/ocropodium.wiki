@@ -1,4 +1,3 @@
-#labels Featured
 # Introduction
 
 This is a little GUI utility for generating and corrected ground-truth transcripts for use with Ocropus's "trainseg" mode.  Originally written for testing Ocropus on handwritten material, it also allows you to manually segment a line of text into it's component characters and export a ".cseg.png" image.
