@@ -9,7 +9,7 @@ It was intended that component parameters would be accessible via the GUI (and n
 # Prerequisites
 
  * (Ocropus](http://code.google.com/p/ocropus/) >= 0.4.4
- * [Iulib](http://code.google.com/p/iulib/
+ * [Iulib](http://code.google.com/p/iulib/)
  * Qt 4.6.1 (older versions might work)
 
 # Building
